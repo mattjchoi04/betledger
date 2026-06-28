@@ -1,0 +1,222 @@
+[
+  {
+    "id": 990001,
+    "referee": "Szymon Marciniak",
+    "date": "2026-06-25T18:00:00+00:00",
+    "venue": { "id": null, "name": "AT&T Stadium", "city": "Arlington, TX" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1001, "name": "USA", "logo": null },
+    "awayTeam": { "id": 1002, "name": "Bolivia", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990002,
+    "referee": "Antonio Mateu",
+    "date": "2026-06-25T18:00:00+00:00",
+    "venue": { "id": null, "name": "Hard Rock Stadium", "city": "Miami, FL" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1003, "name": "Jamaica", "logo": null },
+    "awayTeam": { "id": 1004, "name": "Panama", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990003,
+    "referee": "Facundo Tello",
+    "date": "2026-06-25T21:00:00+00:00",
+    "venue": { "id": null, "name": "MetLife Stadium", "city": "East Rutherford, NJ" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1005, "name": "Argentina", "logo": null },
+    "awayTeam": { "id": 1006, "name": "Chile", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990004,
+    "referee": "Abdulrahman Al-Jassim",
+    "date": "2026-06-25T21:00:00+00:00",
+    "venue": { "id": null, "name": "Rose Bowl", "city": "Pasadena, CA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1007, "name": "South Africa", "logo": null },
+    "awayTeam": { "id": 1008, "name": "Trinidad & Tobago", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990005,
+    "referee": "Danny Makkelie",
+    "date": "2026-06-26T00:00:00+00:00",
+    "venue": { "id": null, "name": "Levi's Stadium", "city": "Santa Clara, CA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1009, "name": "France", "logo": null },
+    "awayTeam": { "id": 1010, "name": "Portugal", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990006,
+    "referee": "Wilton Sampaio",
+    "date": "2026-06-26T00:00:00+00:00",
+    "venue": { "id": null, "name": "Gillette Stadium", "city": "Foxborough, MA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1011, "name": "Morocco", "logo": null },
+    "awayTeam": { "id": 1012, "name": "Honduras", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990007,
+    "referee": "Raphael Claus",
+    "date": "2026-06-26T18:00:00+00:00",
+    "venue": { "id": null, "name": "SoFi Stadium", "city": "Inglewood, CA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1013, "name": "Brazil", "logo": null },
+    "awayTeam": { "id": 1014, "name": "Serbia", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990008,
+    "referee": "Ivan Barton",
+    "date": "2026-06-26T18:00:00+00:00",
+    "venue": { "id": null, "name": "Arrowhead Stadium", "city": "Kansas City, MO" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1015, "name": "Peru", "logo": null },
+    "awayTeam": { "id": 1016, "name": "New Zealand", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990009,
+    "referee": "Felix Zwayer",
+    "date": "2026-06-26T21:00:00+00:00",
+    "venue": { "id": null, "name": "Lincoln Financial Field", "city": "Philadelphia, PA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1017, "name": "Germany", "logo": null },
+    "awayTeam": { "id": 1018, "name": "England", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990010,
+    "referee": "Victor Gomes",
+    "date": "2026-06-26T21:00:00+00:00",
+    "venue": { "id": null, "name": "Lumen Field", "city": "Seattle, WA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1019, "name": "Japan", "logo": null },
+    "awayTeam": { "id": 1020, "name": "Dominican Republic", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990011,
+    "referee": "Ismail Elfath",
+    "date": "2026-06-27T00:00:00+00:00",
+    "venue": { "id": null, "name": "Estadio Azteca", "city": "Mexico City" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1021, "name": "Spain", "logo": null },
+    "awayTeam": { "id": 1022, "name": "South Korea", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990012,
+    "referee": "Mustapha Ghorbal",
+    "date": "2026-06-27T00:00:00+00:00",
+    "venue": { "id": null, "name": "BC Place", "city": "Vancouver" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1023, "name": "Netherlands", "logo": null },
+    "awayTeam": { "id": 1024, "name": "Tanzania", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Group Stage - 3" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990013,
+    "referee": "Szymon Marciniak",
+    "date": "2026-06-29T18:00:00+00:00",
+    "venue": { "id": null, "name": "AT&T Stadium", "city": "Arlington, TX" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1001, "name": "USA", "logo": null },
+    "awayTeam": { "id": 1030, "name": "Colombia", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990014,
+    "referee": "Danny Makkelie",
+    "date": "2026-06-29T21:00:00+00:00",
+    "venue": { "id": null, "name": "MetLife Stadium", "city": "East Rutherford, NJ" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1005, "name": "Argentina", "logo": null },
+    "awayTeam": { "id": 1015, "name": "Peru", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990015,
+    "referee": "Antonio Mateu",
+    "date": "2026-06-30T00:00:00+00:00",
+    "venue": { "id": null, "name": "Hard Rock Stadium", "city": "Miami, FL" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1009, "name": "France", "logo": null },
+    "awayTeam": { "id": 1018, "name": "England", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990016,
+    "referee": "Facundo Tello",
+    "date": "2026-06-30T18:00:00+00:00",
+    "venue": { "id": null, "name": "Rose Bowl", "city": "Pasadena, CA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1021, "name": "Spain", "logo": null },
+    "awayTeam": { "id": 1025, "name": "Italy", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990017,
+    "referee": "Raphael Claus",
+    "date": "2026-06-30T21:00:00+00:00",
+    "venue": { "id": null, "name": "Estadio Azteca", "city": "Mexico City" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1029, "name": "Mexico", "logo": null },
+    "awayTeam": { "id": 1003, "name": "Jamaica", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990018,
+    "referee": "Felix Zwayer",
+    "date": "2026-07-01T00:00:00+00:00",
+    "venue": { "id": null, "name": "SoFi Stadium", "city": "Inglewood, CA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1013, "name": "Brazil", "logo": null },
+    "awayTeam": { "id": 1006, "name": "Chile", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990019,
+    "referee": "Ivan Barton",
+    "date": "2026-07-01T18:00:00+00:00",
+    "venue": { "id": null, "name": "Gillette Stadium", "city": "Foxborough, MA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1017, "name": "Germany", "logo": null },
+    "awayTeam": { "id": 1010, "name": "Portugal", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  },
+  {
+    "id": 990020,
+    "referee": "Wilton Sampaio",
+    "date": "2026-07-01T21:00:00+00:00",
+    "venue": { "id": null, "name": "Levi's Stadium", "city": "Santa Clara, CA" },
+    "status": { "long": "Not Started", "short": "NS", "elapsed": null },
+    "homeTeam": { "id": 1023, "name": "Netherlands", "logo": null },
+    "awayTeam": { "id": 1026, "name": "Croatia", "logo": null },
+    "league": { "id": 1, "name": "FIFA World Cup 2026", "country": "World", "season": 2026, "round": "Round of 32" },
+    "goals": { "home": null, "away": null }
+  }
+]
